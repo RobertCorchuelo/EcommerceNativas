@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/color_primary">
+
+    <!-- Fondo (imagen o color plano) -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fondo_tienda"
+        android:contentDescription="@string/fondo"
+        android:alpha="0.2" />
+
+    <!-- Contenido principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Texto de bienvenida -->
+        <TextView
+            android:id="@+id/tvBienvenida"
+            android:text="@string/bienvenido"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:gravity="center" />
+
+        <!-- Botón Tienda -->
+        <Button
+            android:id="@+id/btnTienda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_tienda"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_button_gradient"/>
+
+        <!-- Botón Perfil -->
+        <Button
+            android:id="@+id/btnPerfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_perfil"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_button_gradient"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Botón Salir -->
+        <Button
+            android:id="@+id/btnSalir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_salir"
+            android:textColor="@android:color/white"
+            android:background="@drawable/rounded_button_border" />
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,32 @@
+<resources>
+
+    <string name="app_name">EcommerceApp</string>
+
+    <!-- Títulos -->
+    <string name="titulo_registro">Registro de Usuario</string>
+
+    <!-- Hints de los campos -->
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Teléfono</string>
+    <string name="hint_direccion">Dirección</string>
+    <string name="hint_fecha_nacimiento">Fecha de nacimiento</string>
+
+    <!-- Checkbox -->
+    <string name="texto_terminos">Acepto los términos y condiciones</string>
+
+    <!-- Botón -->
+    <string name="btn_confirmar">Confirmar Registro</string>
+
+    <!-- Mensajes de validación -->
+    <string name="msg_aceptar_terminos">Debes aceptar los términos y condiciones</string>
+    <string name="msg_registro_exitoso">Registro exitoso</string>
+
+    <string name="fondo">Fondo principal</string>
+    <string name="bienvenido">¡Bienvenido!</string>
+    <string name="btn_tienda">Entrar a la Tienda</string>
+    <string name="btn_perfil">Mi Perfil</string>
+    <string name="btn_salir">Cerrar Sesión</string>
+
+</resources>
+
